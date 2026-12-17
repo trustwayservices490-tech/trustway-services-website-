@@ -23,3 +23,14 @@ footer img[alt*="logo" i] {
   padding: 8px;
   object-fit: contain;
 }
+.hero-visual {
+  background-image: url('a_polished_branded_logistics_composite_image_for.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.hero-visual > * {
+  display: none !important;
+}
