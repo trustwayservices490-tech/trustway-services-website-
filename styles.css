@@ -14,3 +14,12 @@ footer .footer-logo img {
   background-color: #ffffff !important;
   object-fit: contain;
 }
+footer .footer-brand img,
+footer .brand img,
+footer img[alt*="logo" i] {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border-radius: 8px;
+  padding: 8px;
+  object-fit: contain;
+}
